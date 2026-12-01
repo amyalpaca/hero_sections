@@ -1,0 +1,32 @@
+html, body {
+    height: 100%;
+}
+
+nav {
+    display: flex;
+    height: 5rem;
+    justify-content: space-around;
+    align-items: center;
+    background-color: pink;
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+h2 {
+    font-size: 3rem;
+}
+
+.hero1 {
+    height: 100%;
+    background-image: url(https://imgs.search.brave.com/n32mh2VzjpqDMD8-7CLrrASxSB4HevrzDtV4Hr4CtfA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvdGh1bWJu/YWlsL2FscGFjYXMt/b24tYS1zdW5ueS1k/YXktZG42cXoxOHk2/aDF5eTV6ei5qcGc);
+    background-size: cover;
+}
+
+.hero2 {
+    height: 100%;
+    background-image: url(https://imgs.search.brave.com/joGYCVcfWyY1_E6jtRv25qRWLCX-SZNKMt8KNr1TVHQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzExLzA3LzExLzYy/LzM2MF9GXzExMDcx/MTYyMDJfZkx0cVlp/QnRIWjRZZGl3enpx/TE8xQkVSeE03VjlI/RDQuanBn);
+    background-size: cover;
+
+}
